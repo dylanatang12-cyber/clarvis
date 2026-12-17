@@ -1,0 +1,8 @@
+Clarvis is licensed under the GNU Affero General Public License v3.0 (see LICENSE).
+
+Sources/analyzer.swift (speech recognition with Apple's SpeechAnalyzer) is adapted from Roamies
+by KenKaiii, https://github.com/KenKaiii/Roamies (showcase/tauri/src-tauri/voice/main.swift),
+licensed AGPL-3.0. Because of that file, Clarvis as a whole is distributed under AGPL-3.0.
+
+Claude's background browser uses Microsoft's Playwright MCP server (@playwright/mcp, Apache-2.0),
+installed separately by the user.

@@ -55,9 +55,9 @@ find . -mindepth 1 -maxdepth 1 ! -name .git ! -name setup.sh ! -name HOW-TO-INST
 ( cd "$SRC" && tar --exclude .git --exclude .DS_Store --exclude .build --exclude 'build' --exclude '*.zip' -cf - . ) | tar -xf -
 
 # 4. Fill in the real repo name and point the README at the friendly installer
-FILES="$(grep -rlI 'OWNER/REPO' --exclude-dir=.git . || true)"
+FILES="$(grep -rlI 'dylanatang12-cyber/clarvis' --exclude-dir=.git . || true)"
 for f in $FILES; do
-  sed -i.bak "s#OWNER/REPO#$REPO#g" "$f" && rm -f "$f.bak"
+  sed -i.bak "s#dylanatang12-cyber/clarvis#$REPO#g" "$f" && rm -f "$f.bak"
 done
 NEWCMD="curl -fsSL https://raw.githubusercontent.com/$REPO/main/setup.sh | bash"
 if [ -f README.md ] && ! grep -q 'HOW-TO-INSTALL.md' README.md; then
